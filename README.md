@@ -57,6 +57,14 @@ Copy `skills/ai-mind-map-generator/` into `~/.gemini/config/skills/`, `~/.claude
 - *"Lập kế hoạch & Brainstorm / Project kickoff & ideation: Organizing goals, stakeholders, risks, deliverables, and timelines"*
 - *"Tóm tắt ghi chú / Meeting or book synthesis: Turning unstructured bullet dumps into a logical hierarchy"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Transform topics and notes into structured hierarchical mind maps and Mermaid diagrams
+- **Target Audience:** Students, Planners, Teams
+- **Operating Manual:** See [skills/ai-mind-map-generator/SKILL.md](./skills/ai-mind-map-generator/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-mind-map-generator to transform topics and notes into structured hierarchical mind maps and Mermaid diagrams."*
+
 ---
 
 ## License / Giấy phép

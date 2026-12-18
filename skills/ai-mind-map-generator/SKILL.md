@@ -1,7 +1,7 @@
 ---
 name: ai-mind-map-generator
 description: >-
-  Use when applying AI Mind Map Generator: >
+  Use when you need to transform topics and notes into structured hierarchical mind maps and Mermaid diagrams | Kích hoạt khi cần chuyển chủ đề và ghi chú thành sơ đồ tư duy phân cấp trực quan.
 ---
 
 # AI Mind Map Generator

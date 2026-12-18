@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-mind-map-generator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Transform topics and notes into structured hierarchical mind maps and Mermaid diagrams. Chuyển chủ đề và ghi chú thành sơ đồ tư duy phân cấp trực quan. Target: Students, Planners, Teams / Sinh viên, Người lập kế hoạch.",
+  "description": "Transform topics and notes into structured hierarchical mind maps and Mermaid diagrams | Chuyển chủ đề và ghi chú thành sơ đồ tư duy phân cấp trực quan",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Hệ thống hóa kiến thức / Study & exam revision: Breaking down textbooks, lectures, or certifications into memorable branches",

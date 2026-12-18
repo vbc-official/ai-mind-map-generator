@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-mind-map-generator",
-  "homepage": "https://github.com/vbc-official/ai-mind-map-generator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Transform topics and notes into structured hierarchical mind maps and Mermaid diagrams. Chuyển chủ đề và ghi chú thành sơ đồ tư duy phân cấp trực quan. Target: Students, Planners, Teams / Sinh viên, Người lập kế hoạch.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

@@ -1,17 +1,7 @@
 ---
 name: ai-mind-map-generator
-description: >
-  Transform topics and notes into structured hierarchical mind maps and Mermaid diagrams.
-  Chuyển chủ đề, tài liệu và ghi chú thành sơ đồ tư duy phân cấp trực quan.
-metadata:
-  title: "AI Mind Map Generator"
-  group: "Global Bilingual"
-  target_users: "Students, Planners, Teams / Sinh viên, Người lập kế hoạch"
-  menu_categories:
-    - "Design"
-    - "Education"
-    - "Documents"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Mind Map Generator: >
 ---
 
 # AI Mind Map Generator
